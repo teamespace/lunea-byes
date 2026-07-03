@@ -56,7 +56,7 @@ const AboutAnimation = () => {
     const ctx = gsap.context(() => {
       gsap.fromTo(
         eyebrowRef.current,
-        { opacity: 0, y: 20 },
+        { opacity: 0, y: 50 },
         {
           opacity: 1,
           y: 0,
@@ -65,7 +65,7 @@ const AboutAnimation = () => {
           scrollTrigger: {
             trigger: section,
             start: "top 80%",
-            toggleActions: "play none none reverse",
+            once: true,
           },
         }
       );
@@ -81,14 +81,14 @@ const AboutAnimation = () => {
           scrollTrigger: {
             trigger: section,
             start: "top 75%",
-            toggleActions: "play none none reverse",
+            once: true,
           },
         }
       );
 
       gsap.fromTo(
         ".about-feature",
-        { opacity: 0, y: 30 },
+        { opacity: 0, y: 50 },
         {
           opacity: 1,
           y: 0,
@@ -98,7 +98,7 @@ const AboutAnimation = () => {
           scrollTrigger: {
             trigger: featuresRef.current,
             start: "top 85%",
-            toggleActions: "play none none reverse",
+            once: true,
           },
         }
       );

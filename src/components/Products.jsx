@@ -129,36 +129,40 @@ const Products = () => {
     const section = sectionRef.current;
     if (!section) return;
 
+    // Hide elements initially
+    if (headerRef.current) gsap.set(headerRef.current, { opacity: 0, y: 50 });
+    gsap.set(cardsRef.current, { opacity: 0, y: 60 });
+
     const ctx = gsap.context(() => {
       gsap.fromTo(
         headerRef.current,
-        { opacity: 0, y: 30 },
+        { opacity: 0, y: 50 },
         {
           opacity: 1,
           y: 0,
-          duration: 0.8,
-          ease: "power2.out",
+          duration: 1,
+          ease: "power3.out",
           scrollTrigger: {
             trigger: section,
             start: "top 80%",
-            toggleActions: "play none none reverse",
+            once: true,
           },
         }
       );
 
       gsap.fromTo(
         cardsRef.current,
-        { opacity: 0, y: 40 },
+        { opacity: 0, y: 60 },
         {
           opacity: 1,
           y: 0,
-          duration: 0.7,
-          stagger: 0.08,
-          ease: "power2.out",
+          duration: 0.8,
+          stagger: 0.1,
+          ease: "power3.out",
           scrollTrigger: {
             trigger: section,
-            start: "top 75%",
-            toggleActions: "play none none reverse",
+            start: "top 72%",
+            once: true,
           },
         }
       );

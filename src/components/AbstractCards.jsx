@@ -74,7 +74,7 @@ const AbstractCards = () => {
       // Staggered fade-in for text elements
       const els = sticky.querySelectorAll(".reveal-el");
       if (els.length) {
-        gsap.set(els, { opacity: 0, y: 30 });
+        gsap.set(els, { opacity: 0, y: 50 });
         ScrollTrigger.create({
           trigger: section,
           start: "top 80%",

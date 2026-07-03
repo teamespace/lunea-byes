@@ -47,18 +47,18 @@ const Hero = () => {
       const tl = gsap.timeline({ delay: 0.2 });
       tl.fromTo(
         headingRef.current,
-        { opacity: 0, y: 40 },
+        { opacity: 0, y: 60 },
         { opacity: 1, y: 0, duration: 1, ease: "power3.out" }
       )
         .fromTo(
           subRef.current,
-          { opacity: 0, y: 30 },
+          { opacity: 0, y: 50 },
           { opacity: 1, y: 0, duration: 0.8, ease: "power2.out" },
           "-=0.6"
         )
         .fromTo(
           ctaRef.current,
-          { opacity: 0, y: 30 },
+          { opacity: 0, y: 50 },
           { opacity: 1, y: 0, duration: 0.8, ease: "power2.out" },
           "-=0.5"
         );

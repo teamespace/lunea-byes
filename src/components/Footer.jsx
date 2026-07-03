@@ -19,7 +19,7 @@ const Footer = () => {
     const ctx = gsap.context(() => {
       gsap.fromTo(
         topRef.current,
-        { opacity: 0, y: 20 },
+        { opacity: 0, y: 50 },
         {
           opacity: 1,
           y: 0,
@@ -28,14 +28,14 @@ const Footer = () => {
           scrollTrigger: {
             trigger: footer,
             start: "top 85%",
-            toggleActions: "play none none reverse",
+            once: true,
           },
         }
       );
 
       gsap.fromTo(
         gridRef.current?.children || [],
-        { opacity: 0, y: 30 },
+        { opacity: 0, y: 50 },
         {
           opacity: 1,
           y: 0,
@@ -45,14 +45,14 @@ const Footer = () => {
           scrollTrigger: {
             trigger: gridRef.current,
             start: "top 85%",
-            toggleActions: "play none none reverse",
+            once: true,
           },
         }
       );
 
       gsap.fromTo(
         bottomRef.current,
-        { opacity: 0, y: 20 },
+        { opacity: 0, y: 50 },
         {
           opacity: 1,
           y: 0,
@@ -61,7 +61,7 @@ const Footer = () => {
           scrollTrigger: {
             trigger: bottomRef.current,
             start: "top 90%",
-            toggleActions: "play none none reverse",
+            once: true,
           },
         }
       );

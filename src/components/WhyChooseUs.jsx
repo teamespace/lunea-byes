@@ -113,7 +113,7 @@ const WhyChooseUs = () => {
     // Fade in header on scroll
     const headerEl = section.querySelector(".wcu-header");
     if (headerEl) {
-      gsap.set(headerEl, { opacity: 0, y: 30 });
+      gsap.set(headerEl, { opacity: 0, y: 50 });
       ScrollTrigger.create({
         trigger: section,
         start: "top 80%",

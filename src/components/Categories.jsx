@@ -70,7 +70,7 @@ const Categories = () => {
     const ctx = gsap.context(() => {
       gsap.fromTo(
         headerRef.current,
-        { opacity: 0, y: 30 },
+        { opacity: 0, y: 50 },
         {
           opacity: 1,
           y: 0,
@@ -79,14 +79,14 @@ const Categories = () => {
           scrollTrigger: {
             trigger: section,
             start: "top 80%",
-            toggleActions: "play none none reverse",
+            once: true,
           },
         }
       );
 
       gsap.fromTo(
         [trackRef.current, navRef.current],
-        { opacity: 0, y: 40 },
+        { opacity: 0, y: 60 },
         {
           opacity: 1,
           y: 0,
@@ -96,7 +96,7 @@ const Categories = () => {
           scrollTrigger: {
             trigger: section,
             start: "top 75%",
-            toggleActions: "play none none reverse",
+            once: true,
           },
         }
       );

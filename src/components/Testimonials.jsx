@@ -150,7 +150,7 @@ const Testimonials = () => {
           ease: "power2.out",
           scrollTrigger: {
             trigger: section,
-            start: "top 60%",
+            start: "top 65%",
             once: true,
           },
         }

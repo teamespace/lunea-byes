@@ -116,7 +116,7 @@ const WhyChooseUs = () => {
       gsap.set(headerEl, { opacity: 0, y: 50 });
       ScrollTrigger.create({
         trigger: section,
-        start: "top 60%",
+        start: "top 65%",
         onEnter: () => gsap.to(headerEl, { opacity: 1, y: 0, duration: 1.3, ease: "power2.out" }),
         once: true,
       });

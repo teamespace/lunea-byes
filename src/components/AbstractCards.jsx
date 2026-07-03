@@ -77,7 +77,7 @@ const AbstractCards = () => {
         gsap.set(els, { opacity: 0, y: 50 });
         ScrollTrigger.create({
           trigger: section,
-          start: "top 60%",
+          start: "top 65%",
           onEnter: () => {
             gsap.to(els, {
               opacity: 1,

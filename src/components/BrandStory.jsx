@@ -65,11 +65,11 @@ const BrandStory = () => {
         {
           opacity: 1,
           y: 0,
-          duration: 0.8,
+          duration: 1.3,
           ease: "power2.out",
           scrollTrigger: {
             trigger: section,
-            start: "top 80%",
+            start: "top 60%",
             once: true,
           },
         }
@@ -81,11 +81,11 @@ const BrandStory = () => {
         {
           opacity: 1,
           y: 0,
-          duration: 0.9,
+          duration: 1.4,
           ease: "power2.out",
           scrollTrigger: {
             trigger: section,
-            start: "top 75%",
+            start: "top 55%",
             once: true,
           },
         }
@@ -97,12 +97,12 @@ const BrandStory = () => {
         {
           opacity: 1,
           y: 0,
-          duration: 0.9,
+          duration: 1.4,
           delay: 0.15,
           ease: "power2.out",
           scrollTrigger: {
             trigger: section,
-            start: "top 75%",
+            start: "top 55%",
             once: true,
           },
         }

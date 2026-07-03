@@ -140,11 +140,11 @@ const Products = () => {
         {
           opacity: 1,
           y: 0,
-          duration: 1,
+          duration: 1.3,
           ease: "power3.out",
           scrollTrigger: {
             trigger: section,
-            start: "top 80%",
+            start: "top 60%",
             once: true,
           },
         }
@@ -156,12 +156,12 @@ const Products = () => {
         {
           opacity: 1,
           y: 0,
-          duration: 0.8,
+          duration: 1.3,
           stagger: 0.1,
           ease: "power3.out",
           scrollTrigger: {
             trigger: section,
-            start: "top 72%",
+            start: "top 50%",
             once: true,
           },
         }

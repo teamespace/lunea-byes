@@ -23,11 +23,11 @@ const Footer = () => {
         {
           opacity: 1,
           y: 0,
-          duration: 0.7,
+          duration: 1.2,
           ease: "power2.out",
           scrollTrigger: {
             trigger: footer,
-            start: "top 85%",
+            start: "top 55%",
             once: true,
           },
         }
@@ -39,12 +39,12 @@ const Footer = () => {
         {
           opacity: 1,
           y: 0,
-          duration: 0.7,
+          duration: 1.2,
           stagger: 0.08,
           ease: "power2.out",
           scrollTrigger: {
             trigger: gridRef.current,
-            start: "top 85%",
+            start: "top 55%",
             once: true,
           },
         }
@@ -56,11 +56,11 @@ const Footer = () => {
         {
           opacity: 1,
           y: 0,
-          duration: 0.7,
+          duration: 1.2,
           ease: "power2.out",
           scrollTrigger: {
             trigger: bottomRef.current,
-            start: "top 90%",
+            start: "top 60%",
             once: true,
           },
         }

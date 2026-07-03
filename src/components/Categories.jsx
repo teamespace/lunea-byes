@@ -74,11 +74,11 @@ const Categories = () => {
         {
           opacity: 1,
           y: 0,
-          duration: 0.8,
+          duration: 1.3,
           ease: "power2.out",
           scrollTrigger: {
             trigger: section,
-            start: "top 80%",
+            start: "top 60%",
             once: true,
           },
         }
@@ -90,12 +90,12 @@ const Categories = () => {
         {
           opacity: 1,
           y: 0,
-          duration: 0.8,
+          duration: 1.3,
           stagger: 0.15,
           ease: "power2.out",
           scrollTrigger: {
             trigger: section,
-            start: "top 75%",
+            start: "top 55%",
             once: true,
           },
         }

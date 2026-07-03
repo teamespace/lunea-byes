@@ -77,12 +77,12 @@ const AbstractCards = () => {
         gsap.set(els, { opacity: 0, y: 50 });
         ScrollTrigger.create({
           trigger: section,
-          start: "top 80%",
+          start: "top 60%",
           onEnter: () => {
             gsap.to(els, {
               opacity: 1,
               y: 0,
-              duration: 0.7,
+              duration: 1.2,
               stagger: 0.12,
               ease: "power2.out",
             });

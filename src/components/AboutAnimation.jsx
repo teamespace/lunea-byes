@@ -60,11 +60,11 @@ const AboutAnimation = () => {
         {
           opacity: 1,
           y: 0,
-          duration: 0.7,
+          duration: 1.2,
           ease: "power2.out",
           scrollTrigger: {
             trigger: section,
-            start: "top 80%",
+            start: "top 60%",
             once: true,
           },
         }
@@ -75,12 +75,12 @@ const AboutAnimation = () => {
         { yPercent: 100 },
         {
           yPercent: 0,
-          duration: 1,
+          duration: 1.3,
           stagger: 0.08,
           ease: "power3.out",
           scrollTrigger: {
             trigger: section,
-            start: "top 75%",
+            start: "top 55%",
             once: true,
           },
         }
@@ -92,12 +92,12 @@ const AboutAnimation = () => {
         {
           opacity: 1,
           y: 0,
-          duration: 0.7,
+          duration: 1.2,
           stagger: 0.1,
           ease: "power2.out",
           scrollTrigger: {
             trigger: featuresRef.current,
-            start: "top 85%",
+            start: "top 55%",
             once: true,
           },
         }

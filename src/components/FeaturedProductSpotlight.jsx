@@ -95,11 +95,11 @@ const FeaturedProductSpotlight = () => {
         {
           opacity: 1,
           x: 0,
-          duration: 0.9,
+          duration: 1.4,
           ease: "power2.out",
           scrollTrigger: {
             trigger: section,
-            start: "top 75%",
+            start: "top 55%",
             once: true,
           },
         }
@@ -111,12 +111,12 @@ const FeaturedProductSpotlight = () => {
         {
           opacity: 1,
           x: 0,
-          duration: 0.9,
+          duration: 1.4,
           delay: 0.1,
           ease: "power2.out",
           scrollTrigger: {
             trigger: section,
-            start: "top 75%",
+            start: "top 55%",
             once: true,
           },
         }

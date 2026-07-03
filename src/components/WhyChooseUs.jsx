@@ -70,7 +70,7 @@ const Card = ({ data }) => {
           ease: "back.out(1.4)",
           scrollTrigger: {
             trigger: card.parentElement,
-            start: "top 85%",
+            start: "top 55%",
             end: "top 25%",
             scrub: 1.5,
           },
@@ -116,8 +116,8 @@ const WhyChooseUs = () => {
       gsap.set(headerEl, { opacity: 0, y: 50 });
       ScrollTrigger.create({
         trigger: section,
-        start: "top 80%",
-        onEnter: () => gsap.to(headerEl, { opacity: 1, y: 0, duration: 0.8, ease: "power2.out" }),
+        start: "top 60%",
+        onEnter: () => gsap.to(headerEl, { opacity: 1, y: 0, duration: 1.3, ease: "power2.out" }),
         once: true,
       });
     }

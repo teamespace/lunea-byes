@@ -61,11 +61,12 @@ const Card = ({ data }) => {
     const ctx = gsap.context(() => {
       gsap.fromTo(
         card,
-        { y: 300, x: offsetX, rotate: 0 },
+        { y: 300, x: offsetX, rotate: 0, opacity: 0 },
         {
           y: offsetY,
           x: 0,
           rotate: rotate,
+          opacity: 1,
           ease: "back.out(1.4)",
           scrollTrigger: {
             trigger: card.parentElement,
@@ -108,6 +109,18 @@ const WhyChooseUs = () => {
     if (!section || !watermark) return;
 
     gsap.set(watermark, { opacity: 0, visibility: "hidden" });
+
+    // Fade in header on scroll
+    const headerEl = section.querySelector(".wcu-header");
+    if (headerEl) {
+      gsap.set(headerEl, { opacity: 0, y: 30 });
+      ScrollTrigger.create({
+        trigger: section,
+        start: "top 80%",
+        onEnter: () => gsap.to(headerEl, { opacity: 1, y: 0, duration: 0.8, ease: "power2.out" }),
+        once: true,
+      });
+    }
 
     const st = ScrollTrigger.create({
       trigger: section,
@@ -152,7 +165,7 @@ const WhyChooseUs = () => {
       </div>
 
       <div className="relative z-10 mx-auto max-w-6xl px-4 md:px-6 pt-20">
-        <div className="mb-4 flex flex-col items-center">
+        <div className="wcu-header mb-4 flex flex-col items-center">
           <div className="flex items-center gap-2.5">
             <span className="h-2 w-2 bg-[#4a7c59]" />
             <span className="text-[11px] font-medium uppercase tracking-[0.14em] text-[#5a5a5a]">Our Promise</span>

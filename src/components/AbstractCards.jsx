@@ -71,6 +71,26 @@ const AbstractCards = () => {
     });
 
     const ctx = gsap.context(() => {
+      // Staggered fade-in for text elements
+      const els = sticky.querySelectorAll(".reveal-el");
+      if (els.length) {
+        gsap.set(els, { opacity: 0, y: 30 });
+        ScrollTrigger.create({
+          trigger: section,
+          start: "top 80%",
+          onEnter: () => {
+            gsap.to(els, {
+              opacity: 1,
+              y: 0,
+              duration: 0.7,
+              stagger: 0.12,
+              ease: "power2.out",
+            });
+          },
+          once: true,
+        });
+      }
+
       const tl = gsap.timeline({
         scrollTrigger: {
           trigger: section,
@@ -130,23 +150,23 @@ const AbstractCards = () => {
         ref={stickyRef}
         className="sticky top-0 h-screen w-full flex flex-col items-center justify-center bg-white text-[#1b1b1b] overflow-x-clip"
       >
-        <div className="flex items-center gap-2.5">
+        <div className="reveal-el flex items-center gap-2.5">
           <span className="h-2 w-2 bg-[#4a7c59]" />
           <span className="text-[11px] font-medium uppercase tracking-[0.14em] text-[#5a5a5a]">Shop Now</span>
         </div>
-        <h2 className="mt-4 max-md:text-[10vw] text-center text-[9vw] font-normal leading-[.8] tracking-tight">
+        <h2 className="reveal-el mt-4 max-md:text-[10vw] text-center text-[9vw] font-normal leading-[.8] tracking-tight">
           Your best
           <br />
           skin awaits
         </h2>
 
-        <p className="mt-10 max-md:mt-8 max-md:w-[85vw] max-md:text-[3.7vw] w-[40%] text-center text-[1.3vw] leading-[1.3] tracking-tight text-[#5a5a5a]">
+        <p className="reveal-el mt-10 max-md:mt-8 max-md:w-[85vw] max-md:text-[3.7vw] w-[40%] text-center text-[1.3vw] leading-[1.3] tracking-tight text-[#5a5a5a]">
           Every bottle is a step toward the kind of skin that doesn't need to be hidden. Start your ritual today.
         </p>
 
         <button
           type="button"
-          className="mt-10 max-md:mt-8 max-md:px-8 max-md:py-3 max-md:text-[4vw] rounded-xl bg-[#4a7c59] px-8 py-3.5 text-[1.25vw] font-normal text-white"
+          className="reveal-el mt-10 max-md:mt-8 max-md:px-8 max-md:py-3 max-md:text-[4vw] rounded-xl bg-[#4a7c59] px-8 py-3.5 text-[1.25vw] font-normal text-white"
         >
           Shop Now
         </button>
